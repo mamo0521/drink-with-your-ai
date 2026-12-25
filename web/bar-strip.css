@@ -1,4 +1,4 @@
-@font-face{font-family:BarXiHei;src:url('/assets/fonts/LXGWNeoXiHei.ttf') format('truetype');font-display:swap}
+@font-face{font-family:BarXiHei;src:url('/assets/fonts/MamoXiHei-sub.woff2') format("woff2");font-display:swap}
 .bar-strip{position:relative;height:54px;min-height:54px;width:100%;max-width:392px;margin:0 auto -6px;isolation:isolate;font-family:BarXiHei,system-ui,sans-serif;color:#4a3f35}
 .bar-strip[hidden]{display:none!important}
 #act-bar.bar-strip{display:block;padding:0;border:0;background:transparent;box-shadow:none;overflow:visible;margin-bottom:-14px}

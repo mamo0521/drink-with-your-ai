@@ -25,7 +25,7 @@ Program code is under the PolyForm Noncommercial License 1.0.0 (see LICENSE).
 | `Caveat-latin.woff2` | Caveat | SIL Open Font License 1.1 |
 | `MamoWenKai-sub.woff2` | 霞鹜文楷 LXGW WenKai | SIL Open Font License 1.1 |
 | `MamoSongti-sub.woff2` | 思源宋体 Source Han Serif | SIL Open Font License 1.1 |
-| `LXGWNeoXiHei.ttf` | 霞鹜新晰黑 LXGW Neo XiHei | IPA Font License 1.0 |
+| `MamoXiHei-sub.woff2` | 霞鹜新晰黑 LXGW Neo XiHei（子集，按 IPA 许可第 3 条改名为 Mamo XiHei） | IPA Font License 1.0 |
 | `MamoKai-sub.woff2` | 文鼎PL简中楷 AR PL KaitiM GB | Arphic Public License |
 
 3D 骰子用的 three.js 是 MIT 许可。
